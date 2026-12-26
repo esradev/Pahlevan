@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #1b1410;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-persian {
+  font-family: 'Vazirmatn', 'Plus Jakarta Sans', sans-serif;
+}
+
+.pixel-art {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.persian-frame {
+  box-shadow:
+    inset 0 0 0 1px rgba(217, 169, 78, 0.45),
+    0 12px 32px rgba(10, 6, 4, 0.45);
+}
+
+.tile-divider {
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(217, 169, 78, 0.65) 20%,
+    rgba(45, 168, 165, 0.85) 50%,
+    rgba(217, 169, 78, 0.65) 80%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-gentle {
+    animation: none;
+  }
+}

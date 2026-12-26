@@ -1,0 +1,6 @@
+{
+  "name": "Pahlevan: Legend of the Arena",
+  "description": "A 2D hand-drawn Persian action-adventure beat-'em-up inspired by Pahlevanan, featuring traditional wrestling combat, five authentic Iranian levels, and legendary bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
